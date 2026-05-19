@@ -1,0 +1,20 @@
+[
+  {
+    "case_id": "FARM001",
+    "crop": "Rice",
+    "raw_input": "My paddy crop in Tamil Nadu is showing diamond-shaped brown spots on the leaves. The centre of each spot is grey and the edges are brown. The spots are appearing on most leaves and some stems also have dark markings near the neck. The plants are in the flowering stage and I am worried about the grain. We had heavy rains last week and temperature is around 27 degrees.",
+    "image_base64": null
+  },
+  {
+    "case_id": "FARM002",
+    "crop": "Tomato",
+    "raw_input": "Our tomato plants in Andhra Pradesh are turning yellow starting from the bottom leaves. The yellowing is uniform — not patchy or spotted — and the leaves are just pale yellow-green all over. Upper leaves look normal still. Plants seem smaller than expected and some stems are slightly reddish. We have not applied much fertilizer this season. Soil test was not done.",
+    "image_base64": null
+  },
+  {
+    "case_id": "FARM003",
+    "crop": "Cotton",
+    "raw_input": "Cotton leaves in my Maharashtra field are curling upward and the veins on the underside are becoming very thick and dark green. The leaves are smaller than normal and the plants are stunted. I am seeing many small white flies on the underside of leaves. I started noticing this problem 3 weeks ago on one side of the field and now it has spread to nearly half the field.",
+    "image_base64": null
+  }
+]

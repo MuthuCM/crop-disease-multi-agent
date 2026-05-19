@@ -1,0 +1,167 @@
+[
+  {
+    "id": "CD001",
+    "crop": "Rice",
+    "disease": "Rice Blast",
+    "type": "fungal",
+    "content": "Rice Blast (Magnaporthe oryzae) is the most devastating rice disease worldwide. Symptoms include diamond-shaped lesions with grey centres and brown margins on leaves, neck rot causing panicle to fall over, and white or grey cottony growth under humid conditions. The disease thrives in temperatures 24-28°C with high humidity (>90%). Spores spread via wind and water splash. Losses can reach 30-80% of yield if untreated.",
+    "treatment": "Apply tricyclazole 75% WP at 0.6 g/L or isoprothiolane 40% EC at 1.5 mL/L. For organic control: neem oil spray (3% concentration) every 7 days, silicon supplementation to strengthen cell walls. Destroy infected plant residues. Avoid excess nitrogen fertilization. Use resistant varieties like IR64, Samba Mahsuri.",
+    "safety_class": "Low-hazard Chemical",
+    "cost_range": "INR 800-1200 per acre",
+    "source": "ICAR Rice Disease Management Guidelines 2023"
+  },
+  {
+    "id": "CD002",
+    "crop": "Rice",
+    "disease": "Bacterial Leaf Blight",
+    "type": "bacterial",
+    "content": "Bacterial Leaf Blight (Xanthomonas oryzae pv. oryzae) causes water-soaked to yellowish stripes on leaf margins that turn white to yellow. Leaves may wilt and roll. Milky or opaque droplets exude from fresh lesions in the morning. Most severe during humid weather after flooding or storms. Can cause 20-30% yield loss in susceptible varieties.",
+    "treatment": "No effective chemical treatment once established; focus on prevention. Apply copper-based bactericides (Copper oxychloride 50% WP at 2.5 g/L) at early infection. Drain fields to reduce waterlogging. Apply potassium fertilizer to enhance resistance. Remove and destroy infected plants. Use certified disease-free seed. Plant resistant varieties BPT 5204, Swarna Sub1.",
+    "safety_class": "Low-hazard Chemical",
+    "cost_range": "INR 400-700 per acre",
+    "source": "IRRI Bacterial Disease Management Bulletin"
+  },
+  {
+    "id": "CD003",
+    "crop": "Rice",
+    "disease": "Brown Plant Hopper",
+    "type": "pest",
+    "content": "Brown Plant Hopper (Nilaparvata lugens) causes 'hopper burn' — circular patches of yellowing and drying plants. Insects cluster at the base of plants, sucking sap. Honeydew secretion encourages sooty mould. BPH is a major vector for Rice Grassy Stunt Virus and Ragged Stunt Virus. Population explosions cause complete crop failure.",
+    "treatment": "Apply imidacloprid 17.8% SL at 0.3 mL/L or buprofezin 25% WP at 1.0 g/L. For organic management: NSKE (Neem Seed Kernel Extract) 5% spray. Maintain field drainage, avoid dense planting. Release natural enemies: Cyrtorhinus lividipennis (mirid bug). Avoid broad-spectrum insecticides that kill natural enemies.",
+    "safety_class": "High-hazard Chemical",
+    "cost_range": "INR 1000-1800 per acre",
+    "source": "NIPHM Pest Management Guidelines 2022"
+  },
+  {
+    "id": "CD004",
+    "crop": "Wheat",
+    "disease": "Yellow Rust (Stripe Rust)",
+    "type": "fungal",
+    "content": "Yellow Rust (Puccinia striiformis) appears as yellow-orange pustules in stripes along leaves. Pustules contain powdery yellow spores. Disease develops rapidly in cool, moist conditions (10-15°C). Young leaves are most susceptible. Entire fields can turn yellow-orange within 2 weeks of severe outbreak. Causes 10-70% yield loss.",
+    "treatment": "Apply propiconazole 25% EC at 0.1% or tebuconazole 250 EW at 0.15 mL/L at first sign of disease. Repeat after 14 days if conditions remain favourable. Use certified resistant varieties: HD 3226, K 307. Remove volunteer wheat plants. Monitor from tillering stage. Early detection critical — treat when <5% leaves infected.",
+    "safety_class": "Low-hazard Chemical",
+    "cost_range": "INR 600-1000 per acre",
+    "source": "CIMMYT Wheat Rust Surveillance Network"
+  },
+  {
+    "id": "CD005",
+    "crop": "Wheat",
+    "disease": "Karnal Bunt",
+    "type": "fungal",
+    "content": "Karnal Bunt (Tilletia indica) partially replaces wheat grain with black, foul-smelling spore masses. Only some grains in a spike are infected. Infected grain has fishy odour due to trimethylamine. Disease is seed and soil-borne. Spreads in cool (18-22°C), humid conditions during flowering. A quarantine pest — must be reported to plant protection authorities.",
+    "treatment": "Seed treatment with carboxin 37.5% + thiram 37.5% DS at 2.5 g/kg seed before planting. Avoid sowing infected seed. Fumigate storage facilities. Report to district agriculture officer as this is a regulated pest. Destroy infected crop residue. Avoid flood irrigation during flowering.",
+    "safety_class": "Refer to agronomist",
+    "cost_range": "INR 300-500 per acre (seed treatment only)",
+    "source": "National Plant Quarantine Station Guidelines"
+  },
+  {
+    "id": "CD006",
+    "crop": "Cotton",
+    "disease": "Cotton Leaf Curl Virus",
+    "type": "viral",
+    "content": "Cotton Leaf Curl Disease (CLCuD) is caused by a begomovirus transmitted by whitefly (Bemisia tabaci). Symptoms include upward or downward leaf curling, dark green veinal thickening (enations) on lower leaf surface, stunted growth, and reduced boll formation. In severe cases, plants become bushy with small distorted leaves. Causes 15-80% yield loss.",
+    "treatment": "No cure once infected; manage whitefly vector. Apply imidacloprid 70% WS at 5-7 g/kg seed (systemic seed treatment). Spray thiamethoxam 25% WG at 0.3 g/L or spiromesifen 22.9% SC at 1.0 mL/L on whitefly colonies. Remove infected plants. Use silver reflective mulches. Plant resistant varieties MRC 7017, Ankur 651.",
+    "safety_class": "High-hazard Chemical",
+    "cost_range": "INR 1200-2000 per acre",
+    "source": "CICR Cotton Disease Management Bulletin 2023"
+  },
+  {
+    "id": "CD007",
+    "crop": "Cotton",
+    "disease": "Fusarium Wilt",
+    "type": "fungal",
+    "content": "Fusarium Wilt (Fusarium oxysporum f.sp. vasinfectum) causes sudden wilting of seedlings or older plants. Internal vascular tissue turns brown when stem is cut. Lower leaves yellow and drop. Plants die rapidly once symptoms appear. Disease is soil-borne and persists for many years. Most severe in sandy soils with poor drainage.",
+    "treatment": "Seed treatment with carboxin 37.5% + thiram 37.5% at 2 g/kg seed. Apply Trichoderma viride 1% WP at 4-5 g/kg seed (biocontrol) and soil incorporation at 2.5 kg/acre. Avoid waterlogging. Practice crop rotation with sorghum or maize. Use resistant varieties LRA 5166, MCU 5. Solarise infected soil in dry season.",
+    "safety_class": "Organic",
+    "cost_range": "INR 500-900 per acre",
+    "source": "ICAR Central Institute for Cotton Research"
+  },
+  {
+    "id": "CD008",
+    "crop": "Tomato",
+    "disease": "Early Blight",
+    "type": "fungal",
+    "content": "Early Blight (Alternaria solani) causes dark brown concentric ring lesions with a yellow halo on older leaves — classic 'target board' appearance. Stem lesions are dark, sunken, and elongated. Fruit lesions are dark, leathery, sunken, and often at the stem end. Disease progresses from bottom leaves upward. Favoured by warm days (24-29°C) and cool nights with heavy dew.",
+    "treatment": "Apply mancozeb 75% WP at 2.0 g/L or chlorothalonil 75% WP at 2.0 g/L at 10-14 day intervals. For organic: copper hydroxide 77% WP at 2.5 g/L, or Bacillus subtilis-based biofungicide. Remove infected lower leaves. Stake plants for air circulation. Avoid overhead irrigation. Mulch to reduce soil splash.",
+    "safety_class": "Low-hazard Chemical",
+    "cost_range": "INR 700-1100 per acre",
+    "source": "IIVR Vegetable Disease Management Guidelines"
+  },
+  {
+    "id": "CD009",
+    "crop": "Tomato",
+    "disease": "Tomato Yellow Leaf Curl Virus",
+    "type": "viral",
+    "content": "TYLCV is transmitted by silverleaf whitefly (Bemisia argentifolii). Symptoms include severe leaf curling, yellowing of leaf margins, reduced leaf size, stunted growth, and poor fruit set. Infected plants rarely recover. Early infection causes near-total yield loss. Late infection reduces yield 15-30%.",
+    "treatment": "Control whitefly vector with imidacloprid 200 SL at 0.3 mL/L or acetamiprid 20% SP at 0.2 g/L. Use yellow sticky traps (40/acre). Install 50-mesh insect-proof nets in nurseries. Remove and destroy infected plants within 24 hours of detection. Plant resistant hybrids: Abhilash, Naveen. Intercrop with marigold as whitefly trap crop.",
+    "safety_class": "Low-hazard Chemical",
+    "cost_range": "INR 900-1400 per acre",
+    "source": "TNAU Agritech Portal — Tomato Virus Management"
+  },
+  {
+    "id": "CD010",
+    "crop": "Tomato",
+    "disease": "Nutrient Deficiency — Nitrogen",
+    "type": "nutrient_deficiency",
+    "content": "Nitrogen deficiency causes uniform yellowing (chlorosis) of older/lower leaves first, progressing upward as deficiency worsens. Plants appear pale green overall. Stems may turn reddish-purple. Growth is stunted. Yields are significantly reduced. Often confused with viral disease but lacks curling or mosaic pattern. Soil test confirms low nitrogen.",
+    "treatment": "Apply urea (46% N) at 25-30 kg/acre as basal and top-dressing. For quick correction: foliar spray of 2% urea solution. Alternatively, apply ammonium nitrate or DAP. Organic option: farmyard manure 5 tonnes/acre, vermicompost 2 tonnes/acre, or green manure incorporation. Ensure proper irrigation for nutrient uptake.",
+    "safety_class": "Organic",
+    "cost_range": "INR 300-600 per acre",
+    "source": "ICAR Nutrient Management for Vegetable Crops"
+  },
+  {
+    "id": "CD011",
+    "crop": "Potato",
+    "disease": "Late Blight",
+    "type": "fungal",
+    "content": "Late Blight (Phytophthora infestans) causes water-soaked lesions on leaves that rapidly turn brown to black with a white sporulating border visible on the underside in humid conditions. Infected tubers show a reddish-brown granular rot beneath the skin. Disease spreads extremely rapidly under cool (10-20°C), wet conditions. Can destroy entire field in 1-2 weeks.",
+    "treatment": "Preventive sprays of mancozeb 75% WP at 2.0 g/L every 7-10 days from crop emergence. At first sign of infection, apply metalaxyl + mancozeb 72% WP at 2.5 g/L or cymoxanil + mancozeb at 2.5 g/L. Destroy cull piles. Use certified seed potatoes. Ridge up soil around plants. Plant resistant varieties: Kufri Jyoti, Kufri Bahar.",
+    "safety_class": "Low-hazard Chemical",
+    "cost_range": "INR 1000-1500 per acre",
+    "source": "CPRI Shimla Late Blight Management Protocol"
+  },
+  {
+    "id": "CD012",
+    "crop": "Potato",
+    "disease": "Common Scab",
+    "type": "bacterial",
+    "content": "Common Scab (Streptomyces scabiei) causes raised, rough, corky lesions on tuber surface ranging from superficial to pitted. Lesions are brown and crusty. Does not affect internal flesh quality. Disease worse in alkaline soils (pH > 5.5) and dry conditions after planting. Primarily a quality/marketability issue rather than yield loss.",
+    "treatment": "Reduce soil pH to 5.0-5.2 by applying elemental sulphur (100 kg/acre) or acidifying fertilizers. Maintain consistent soil moisture after planting (avoid drought stress). Treat seed pieces with thiram 75% WP solution before planting. Practice 3-4 year crop rotation avoiding beets, carrots, turnips. Use resistant varieties: Kufri Himalini, Kufri Lauvkar.",
+    "safety_class": "Organic",
+    "cost_range": "INR 400-700 per acre",
+    "source": "CPRI Potato Disease and Pest Management Manual"
+  },
+  {
+    "id": "CD013",
+    "crop": "Wheat",
+    "disease": "Powdery Mildew",
+    "type": "fungal",
+    "content": "Powdery Mildew (Blumeria graminis f.sp. tritici) appears as white to grey powdery patches on leaves, leaf sheaths, and stems. Patches later turn yellow-brown. Severely infected leaves die prematurely. Disease is favoured by cool, humid weather with high nitrogen. Can cause 5-20% yield loss in susceptible varieties.",
+    "treatment": "Apply propiconazole 25% EC at 0.5 mL/L or triadimefon 25% WP at 1.0 g/L at first sign. Avoid excess nitrogen fertilization. Improve air circulation by reducing plant density. Use resistant varieties: HD 2781, PBW 343. Early season monitoring from tillering stage is essential.",
+    "safety_class": "Low-hazard Chemical",
+    "cost_range": "INR 500-800 per acre",
+    "source": "CIMMYT Wheat Pathology Bulletin"
+  },
+  {
+    "id": "CD014",
+    "crop": "Cotton",
+    "disease": "Bollworm Complex",
+    "type": "pest",
+    "content": "Bollworm complex includes American bollworm (Helicoverpa armigera), Pink bollworm (Pectinophora gossypiella), and Spotted bollworm (Earias vitella). Larvae bore into squares, flowers, and bolls causing shedding and internal damage. Pink bollworm larvae create characteristic 'rosette' flower malformation. Heavy infestations cause 30-60% boll damage.",
+    "treatment": "For Helicoverpa: apply emamectin benzoate 5% SG at 0.4 g/L or spinosad 45% SC at 0.3 mL/L. Install pheromone traps (5/acre) for monitoring. Deploy NPV (Nuclear Polyhedrosis Virus) at 250 LE/acre. Avoid chemical use during flowering to protect pollinators. For organic: Bt (Bacillus thuringiensis) spray at 1 g/L. Harvest frequently to reduce pink bollworm buildup.",
+    "safety_class": "Low-hazard Chemical",
+    "cost_range": "INR 1100-1700 per acre",
+    "source": "CICR Bollworm Management Advisory 2023"
+  },
+  {
+    "id": "CD015",
+    "crop": "Tomato",
+    "disease": "Nutrient Deficiency — Calcium",
+    "type": "nutrient_deficiency",
+    "content": "Calcium deficiency causes blossom end rot (BER) — dark, sunken, leathery patches at the blossom end of fruit. Young leaves may show tip burn and distorted growth. Calcium deficiency is often induced by irregular watering rather than true soil calcium shortage, as water carries calcium into the plant. Common in polytunnel/greenhouse tomatoes.",
+    "treatment": "Maintain consistent soil moisture through drip irrigation or mulching. Foliar spray of calcium nitrate (0.5% solution) every 7-10 days during fruiting. Soil application of calcium sulphate (gypsum) at 50 kg/acre. Avoid excessive potassium and nitrogen which compete with calcium uptake. Test soil — if pH <5.5, apply lime to increase calcium availability.",
+    "safety_class": "Organic",
+    "cost_range": "INR 200-500 per acre",
+    "source": "ICAR Nutrient Management for Vegetable Crops"
+  }
+]
